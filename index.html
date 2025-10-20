@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>HOW TO RESET ANY DEVICE</title>
+<style>
+    /* Dark hacker theme with subtle matrix-like animation */
+    :root{
+      --bg-1:#000700;
+      --bg-2:#001006;
+      --card:#07110b;
+      --neon:#00ff6a;
+      --neon-2:#38ff9a;
+      --muted:#6fb391;
+      --glass:rgba(255,255,255,0.03);
+      --accent-gradient: linear-gradient(90deg,var(--neon),var(--neon-2));
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      -webkit-font-smoothing:antialiated;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;min-height:100vh;background:radial-gradient(circle at 10% 10%, rgba(0,255,106,0.02), transparent 8%), linear-gradient(180deg,var(--bg-1),var(--bg-2));color:var(--neon);display:flex;align-items:center;justify-content:center;padding:18px}
+
+    /* subtle matrix lines animation */
+    .matrix{
+      position:fixed;inset:0;pointer-events:none;opacity:0.15;mix-blend-mode:screen;z-index:0;
+      background-image:linear-gradient(transparent 0 80%, rgba(0,255,110,0.06) 81% 100%);
+      background-size:100% 8px;
+      animation:scan 6s linear infinite;
+    }
+    @keyframes scan{0%{transform:translateY(-10%)}50%{transform:translateY(10%)}100%{transform:translateY(-10%)}}
+
+    .container{width:100%;max-width:920px;position:relative;z-index:1}
+    header{text-align:center;margin-bottom:14px}
+    header h1{margin:0;font-size:1.6rem;background:var(--accent-gradient);-webkit-background-clip:text;color:transparent}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:18px;box-shadow:0 10px 40px rgba(0,0,0,0.6);backdrop-filter:blur(6px)}
+    .lead{color:var(--muted);line-height:1.6;font-size:0.98rem}
+
+    .page{display:none}
+    .page.active{display:block}
+
+    input[type=password], input[type=text]{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--neon);font-size:1rem;margin-top:10px}
+    button{padding:10px 14px;border-radius:10px;border:0;background:var(--accent-gradient);color:#002010;font-weight:700;cursor:pointer}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--neon);padding:10px 12px;border-radius:10px}
+
+    .controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .whatsapp{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,#25d366,#1db954);color:#00110a;text-decoration:none;font-weight:700}
+    .channel{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,#0f9d58,#00b894);color:#00110a;text-decoration:none;font-weight:700}
+
+    ol{margin-top:10px;padding-left:1.1rem;color:var(--muted)}
+    li{margin-bottom:8px}
+    .small{font-size:0.92rem;color:#9bdcb0}
+
+    .recommended{background:rgba(0,0,0,0.12);padding:12px;border-radius:10px;margin-top:12px;border:1px solid rgba(0,255,120,0.06)}
+
+    footer{text-align:center;color:var(--muted);font-size:0.9rem;margin-top:14px}
+
+    .floating-buy{position:fixed;right:16px;bottom:18px;background:linear-gradient(90deg,var(--neon),var(--neon-2));color:#00110a;padding:12px 14px;border-radius:999px;font-weight:800;z-index:3}
+
+    @media(max-width:600px){header h1{font-size:1.25rem}.card{padding:14px}}
+  </style>
+</head>
+<body>
+<div aria-hidden="true" class="matrix"></div>
+<div class="container">
+<div class="card">
+<header>
+<h1>HOW TO RESET ANY DEVICE</h1>
+</header>
+<!-- INTRO (Roman Urdu content only, buttons remain English) -->
+<section class="page active" id="page-intro">
+<p class="lead">Khush aamdeed! Ye website aapko asan aur safe tareeqay batayegi jisse aap apne phone ya kisi doosre device ko reset kar saktay hain. Uska all data delete kr skty h. Uski pics vedios everything delete hojaye gy. </p>
+<h3 style="margin-top:12px">HOW TO USE:</h3>
+<ol>
+<li>Developer se aik access code khareedain.</li>
+<li>Neechay apna access code daalkar poori guide unlock karein.</li>
+<li>Har step ko dhyan se follow karein taake device safely reset ho jaye.</li>
+</ol>
+<form id="code-form">
+<input id="access-code" placeholder="Enter Access Code" required="" type="password"/>
+<div style="display:flex;gap:8px;margin-top:10px">
+<button type="submit">Unlock Guide</button>
+<button class="btn-ghost" id="how-to-buy" type="button">How to Buy</button>
+</div>
+</form>
+<div class="controls">
+<a class="whatsapp" href="https://wa.me/923260602960" rel="noopener" target="_blank">Message on WhatsApp</a>
+<a class="channel" href="https://whatsapp.com/channel/0029VbBbo0O9MF97nc31OQ0g" rel="noopener" target="_blank">Join WhatsApp Channel</a>
+</div>
+
+</section>
+<!-- BUY (Roman Urdu) with payment details -->
+<section class="page" id="page-buy">
+<h2>Access Code Khareedain</h2>
+<p class="lead">Hum aik single access code detay hain jo poori guide unlock karta hai. Code khareedne ke liye WhatsApp par hamein message karein aur payment complete karain. Qeemat: <strong>3500 PKR</strong> (sirf aik martaba ka access).</p>
+<h3 style="margin-top:10px">Payment Details (Easypaisa / JazzCash)</h3>
+<p class="small">Neechay diye gaye number par payment karain, phir WhatsApp par humein payment ka screenshot ya transaction ID bhej kar code hasil karein.</p>
+<ul>
+<li><strong>Number:</strong> 03260602960</li>
+<li><strong>Account Name:</strong> SHAHZAIB</li>
+<li><strong>Methods:</strong> Easypaisa / JazzCash</li>
+</ul>
+<p class="small">(Roman Urdu: Payment k baad hamein WhatsApp par message karein aur payment ka screenshot bhejen. Hum code foran bhej denge.)</p>
+<ol>
+<li>WhatsApp kholen aur message bhejen: <strong> +923260602960 </strong>.</li>
+<li>Batayen ke aap "Reset Guide Access Code" chahte hain aur payment kia hai.</li>
+<li>Payment ka screenshot bhejain — hum code WhatsApp par send kar denge.</li>
+</ol>
+<div class="controls" style="margin-top:12px">
+<button class="btn-ghost" id="back-to-intro">Back</button>
+<a class="whatsapp" href="https://wa.me/923260602960" rel="noopener" target="_blank">Message on WhatsApp</a>
+</div>
+</section>
+<!-- STEPS (Roman Urdu) -->
+<section class="page" id="page-steps">
+<h2>Reset Karne Ka Tareeqa (Step by Step)</h2>
+<p class="lead">Neechay diye gaye steps follow karen taake aap apne Android device ko safely erase kar saktay hain:</p>
+<ol>
+<li>Apne browser ya phone par <a href="https://www.google.com/android/find/" rel="noopener" target="_blank"> DELETE MOBILE DATA </a> kholen.</li>
+<li>Us Google account se sign in karen jo device mein laga hua hai.</li>
+<li>Device list se apna device select karen.</li>
+<li>"Secure device" se device lock kar sakte hain ya "Erase device" select kar ke remote se factory reset karen.</li>
+<li>Erase complete hone ke baad device ko restart karen aur naya setup shuru karen.</li>
+</ol>
+<div class="recommended">
+<h3 style="color:var(--neon)">Recommended Site</h3>
+<p class="small"><a href="https://www.google.com/android/find/" rel="noopener" style="color:var(--neon)" target="_blank"> MOBILE DATA DELETE </a></p>
+</div>
+<div class="controls">
+<button id="to-end">Finish</button>
+<a class="whatsapp" href="https://wa.me/923260602960" rel="noopener" target="_blank">Message on WhatsApp</a>
+<a class="channel" href="https://whatsapp.com/channel/0029VbBbo0O9MF97nc31OQ0g" rel="noopener" target="_blank">Join Channel</a>
+</div>
+</section>
+<!-- END (Roman Urdu) -->
+<section class="page" id="page-end">
+<h2>Kaam Ho Gaya!</h2>
+<p class="lead">Agar aap ne steps sahi tarah follow kiye hain to aapka device reset ho jana chahiye. Mazeed madad ke liye humein WhatsApp par message karein.</p>
+<div class="recommended" style="margin-top:12px">
+<a href="https://www.google.com/android/find/" rel="noopener" style="color:var(--neon)" target="_blank"> MOBILE DATA DELETE </a>
+</div>
+<div class="controls" style="margin-top:12px">
+<a class="whatsapp" href="https://wa.me/923260602960" rel="noopener" target="_blank">Message on WhatsApp</a>
+<a class="channel" href="https://whatsapp.com/channel/0029VbBbo0O9MF97nc31OQ0g" rel="noopener" target="_blank">Join Channel</a>
+</div>
+<footer>
+<p>Developer: SG PLAYER X HACKER ✅ 🔥 — Contact (WhatsApp): +923260602960</p>
+</footer>
+</section>
+</div>
+</div>
+<a class="floating-buy" id="floating-buy">How to Buy — 3500 PKR</a>
+<script>
+    // access code (single fixed code as requested)
+    const ACCESS_CODE = 'SGreset12345@&';
+
+    const pages = {
+      intro: document.getElementById('page-intro'),
+      buy: document.getElementById('page-buy'),
+      steps: document.getElementById('page-steps'),
+      end: document.getElementById('page-end')
+    };
+
+    function show(page){ Object.values(pages).forEach(p=>p.classList.remove('active')); page.classList.add('active'); window.scrollTo({top:0,behavior:'smooth'}); }
+
+    document.getElementById('code-form').addEventListener('submit', e=>{
+      e.preventDefault();
+      const code = document.getElementById('access-code').value.trim();
+      if(code === ACCESS_CODE){
+        alert('Access granted — welcome!');
+        show(pages.steps);
+      } else {
+        alert('Invalid code. Please purchase the access code or try again.');
+      }
+    });
+
+    document.getElementById('how-to-buy').addEventListener('click', ()=> show(pages.buy));
+    document.getElementById('floating-buy').addEventListener('click', ()=> show(pages.buy));
+    document.getElementById('back-to-intro').addEventListener('click', ()=> show(pages.intro));
+    document.getElementById('to-end').addEventListener('click', ()=> show(pages.end));
+
+  </script>
+</body>
+</html>
