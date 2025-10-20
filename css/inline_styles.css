@@ -1,0 +1,57 @@
+
+    /* Dark hacker theme with subtle matrix-like animation */
+    :root{
+      --bg-1:#000700;
+      --bg-2:#001006;
+      --card:#07110b;
+      --neon:#00ff6a;
+      --neon-2:#38ff9a;
+      --muted:#6fb391;
+      --glass:rgba(255,255,255,0.03);
+      --accent-gradient: linear-gradient(90deg,var(--neon),var(--neon-2));
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      -webkit-font-smoothing:antialiated;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;min-height:100vh;background:radial-gradient(circle at 10% 10%, rgba(0,255,106,0.02), transparent 8%), linear-gradient(180deg,var(--bg-1),var(--bg-2));color:var(--neon);display:flex;align-items:center;justify-content:center;padding:18px}
+
+    /* subtle matrix lines animation */
+    .matrix{
+      position:fixed;inset:0;pointer-events:none;opacity:0.15;mix-blend-mode:screen;z-index:0;
+      background-image:linear-gradient(transparent 0 80%, rgba(0,255,110,0.06) 81% 100%);
+      background-size:100% 8px;
+      animation:scan 6s linear infinite;
+    }
+    @keyframes scan{0%{transform:translateY(-10%)}50%{transform:translateY(10%)}100%{transform:translateY(-10%)}}
+
+    .container{width:100%;max-width:920px;position:relative;z-index:1}
+    header{text-align:center;margin-bottom:14px}
+    header h1{margin:0;font-size:1.6rem;background:var(--accent-gradient);-webkit-background-clip:text;color:transparent}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:18px;box-shadow:0 10px 40px rgba(0,0,0,0.6);backdrop-filter:blur(6px)}
+    .lead{color:var(--muted);line-height:1.6;font-size:0.98rem}
+
+    .page{display:none}
+    .page.active{display:block}
+
+    input[type=password], input[type=text]{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--neon);font-size:1rem;margin-top:10px}
+    button{padding:10px 14px;border-radius:10px;border:0;background:var(--accent-gradient);color:#002010;font-weight:700;cursor:pointer}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--neon);padding:10px 12px;border-radius:10px}
+
+    .controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .whatsapp{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,#25d366,#1db954);color:#00110a;text-decoration:none;font-weight:700}
+    .channel{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,#0f9d58,#00b894);color:#00110a;text-decoration:none;font-weight:700}
+
+    ol{margin-top:10px;padding-left:1.1rem;color:var(--muted)}
+    li{margin-bottom:8px}
+    .small{font-size:0.92rem;color:#9bdcb0}
+
+    .recommended{background:rgba(0,0,0,0.12);padding:12px;border-radius:10px;margin-top:12px;border:1px solid rgba(0,255,120,0.06)}
+
+    footer{text-align:center;color:var(--muted);font-size:0.9rem;margin-top:14px}
+
+    .floating-buy{position:fixed;right:16px;bottom:18px;background:linear-gradient(90deg,var(--neon),var(--neon-2));color:#00110a;padding:12px 14px;border-radius:999px;font-weight:800;z-index:3}
+
+    @media(max-width:600px){header h1{font-size:1.25rem}.card{padding:14px}}
+  
